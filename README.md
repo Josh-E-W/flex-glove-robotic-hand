@@ -47,6 +47,12 @@ flex sensors (A0-A3) -> Arduino -> 5 servos
 | 2 | Stop button to GND (internal pull-up) |
 | 7, 8 | Red and green LEDs |
 
+### Wiring diagram
+
+![Wiring diagram: flex sensors on A0-A3, OLED on A4/A5, servos on D3/D5/D6/D9/D10, stop button on D2, LEDs on D7/D8](docs/wiring-diagram.svg)
+
+Each flex sensor forms a voltage divider with a fixed resistor. The resistor values and the servos' 5 V supply aren't recorded here; all grounds are shared.
+
 ## Known limit
 
 The pinky copies the ring finger. The OLED uses A4 and A5, which leaves four analog inputs on an Uno. Comments in both sketches mark what to change for a fifth sensor.
