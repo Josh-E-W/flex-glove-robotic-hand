@@ -2,6 +2,10 @@
 
 A robotic hand that copies the wearer's hand. Flex sensors on a glove measure how far each finger is bent, and an Arduino drives one servo per finger to match. Built for ENME351 (Electronics & Instrumentation II) at the University of Maryland.
 
+[![Video of the robotic hand following the glove](https://i.ytimg.com/vi/1JtKel0R6Ek/hqdefault.jpg)](https://youtu.be/1JtKel0R6Ek)
+
+**[Watch the demo on YouTube](https://youtu.be/1JtKel0R6Ek)**
+
 ## How it works
 
 ```
