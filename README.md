@@ -6,6 +6,22 @@ A robotic hand that copies the wearer's hand. Flex sensors on a glove measure ho
 
 **[Watch the demo on YouTube](https://youtu.be/1JtKel0R6Ek)**
 
+## Photos
+
+| Glove open | Glove closed |
+|---|---|
+| ![Open glove and open robotic hand](docs/glove-open.jpg) | ![Closed glove and curled robotic hand](docs/glove-closed.jpg) |
+
+| OLED readout | Electronics |
+|---|---|
+| ![OLED showing grip percentage and a bar per finger](docs/oled.jpg) | ![Arduino Uno, breadboard and wiring](docs/wiring.jpg) |
+
+## CAD (SolidWorks)
+
+| Hand assembly | Finger, side view | Finger segment |
+|---|---|---|
+| ![Hand assembly with servo mounts](docs/cad-assembly.png) | ![Finger curled, side view](docs/cad-finger-side.png) | ![Single finger segment](docs/cad-segment.png) |
+
 ## How it works
 
 ```
